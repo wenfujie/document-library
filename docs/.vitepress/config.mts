@@ -630,6 +630,7 @@ export default defineConfig({
             { text: '穷爸爸富爸爸', link: '/书籍/穷爸爸富爸爸' },
             { text: '纳瓦尔宝典', link: '/书籍/纳瓦尔宝典' },
             { text: '投资中最简单的事', link: '/书籍/投资中最简单的事' },
+            { text: '简单致富', link: '/书籍/简单致富' },
             { text: '新摄影笔记', link: '/书籍/新摄影笔记' }
           ]
         }
