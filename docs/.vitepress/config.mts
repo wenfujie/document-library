@@ -30,6 +30,7 @@ export default defineConfig({
         items: [
           { text: '心理学', link: '/生活/心理学/需求层次理论' },
           { text: '积累', link: '/生活/积累/良句' },
+          { text: '提升', link: '/生活/提升/坚持运动的理由' },
           { text: '工具', link: '/生活/工具/提前还款计算' }
         ]
       },
@@ -594,6 +595,15 @@ export default defineConfig({
         {
           text: '积累',
           items: [{ text: '良句', link: '/生活/积累/良句' }]
+        },
+        {
+          text: '提升',
+          items: [
+            {
+              text: '坚持运动的理由',
+              link: '/生活/提升/坚持运动的理由'
+            }
+          ]
         },
         {
           text: '工具',
