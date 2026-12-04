@@ -28,9 +28,8 @@ export default defineConfig({
       {
         text: '生活',
         items: [
-          { text: '随想', link: '/生活/随想/催眠自己去跑步的文章' },
           { text: '心理学', link: '/生活/心理学/需求层次理论' },
-          { text: '积累', link: '/生活/积累/沟通' },
+          { text: '积累', link: '/生活/积累/良句' },
           { text: '工具', link: '/生活/工具/提前还款计算' }
         ]
       },
@@ -587,17 +586,6 @@ export default defineConfig({
       ],
       '/生活/': [
         {
-          text: '随想',
-          items: [
-            {
-              text: '催眠自己去跑步的文章',
-              link: '/生活/随想/催眠自己去跑步的文章'
-            },
-            { text: '零碎想法', link: '/生活/随想/零碎想法' },
-            { text: '小事记录', link: '/生活/随想/小事记录' }
-          ]
-        },
-        {
           text: '心理学',
           items: [
             { text: '需求层次理论', link: '/生活/心理学/需求层次理论' }
@@ -605,10 +593,7 @@ export default defineConfig({
         },
         {
           text: '积累',
-          items: [
-            { text: '沟通', link: '/生活/积累/沟通' },
-            { text: '良句', link: '/生活/积累/良句' }
-          ]
+          items: [{ text: '良句', link: '/生活/积累/良句' }]
         },
         {
           text: '工具',
