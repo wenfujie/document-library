@@ -608,7 +608,8 @@ export default defineConfig({
         {
           text: '工具',
           items: [
-            { text: '提前还款计算', link: '/生活/工具/提前还款计算' }
+            { text: '提前还款计算', link: '/生活/工具/提前还款计算' },
+            { text: '挑选指数基金的决策方法', link: '/生活/工具/挑选指数基金的决策方法' }
           ]
         }
       ],
