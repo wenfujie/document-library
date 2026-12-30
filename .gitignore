@@ -8,3 +8,10 @@ docs/.vitepress/cache/deps/
 
 .vitepress
 .workbuddy
+
+# 知识库相关
+.obsidian
+docs/.claude
+.smart-env/
+.copilot/
+copilot/
